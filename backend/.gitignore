@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Build
+dist/
+build/
+
+# Uploads (si tienes carpeta de archivos subidos)
+uploads/
+public/uploads/
+
+# Base de datos local
+*.sqlite
+*.db
+
+# Certificados SSL
+*.pem
+*.key
+*.crt

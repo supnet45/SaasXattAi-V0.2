@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Next.js
+.next/
+out/
+build/
+
+# Logs
+*.log
+
+# Vercel
+.vercel
+
+# PWA
+public/sw.js
+public/workbox-*.js
+
+# Misc
+.DS_Store
+*.pem

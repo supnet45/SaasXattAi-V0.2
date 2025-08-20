@@ -1,0 +1,43 @@
+{
+  "name": "xattai-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "init-tailwind": "node node_modules/tailwindcss/lib/cli.js init -p"
+  },
+  "dependencies": {
+    "@lottiefiles/dotlottie-react": "^0.14.1",
+    "@radix-ui/react-slot": "^1.2.3",
+    "@radix-ui/react-tabs": "^1.1.12",
+    "axios": "^1.10.0",
+    "bootstrap-icons": "^1.13.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "fuse.js": "^7.1.0",
+    "lucide-react": "^0.525.0",
+    "next": "^14",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-feather": "^2.0.10",
+    "react-lottie-player": "^2.1.0",
+    "react-toastify": "^11.0.5",
+    "react-window": "^1.8.11",
+    "react-window-infinite-loader": "^1.0.10",
+    "socket.io-client": "^4.8.1",
+    "sonner": "^2.0.5",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10",
+    "eslint": "^8",
+    "eslint-config-next": "^14",
+    "postcss": "^8",
+    "tailwind-scrollbar-hide": "^4.0.0",
+    "tailwindcss": "^3"
+  }
+}
